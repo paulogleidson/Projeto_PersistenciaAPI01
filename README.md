@@ -2,6 +2,7 @@ Para rodar:
 # BusFlow API
 
 API REST construída com FastAPI e persistência em Delta Lake.
+Paginação pensada para alta performance.
 
 ## Tecnologias
 
